@@ -1,0 +1,12 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        fre1 = {}
+        fre2 = {}
+        if len(s) != len(t):
+            return False
+        for char in s:
+            fre1[char] = fre1.get(char, 0) + 1
+        for char in t:
+            fre2[char] = fre2.get(char, 0) + 1
+        return fre1 == fre2
+        
